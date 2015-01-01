@@ -114,7 +114,8 @@ https://forensics.inf.tu-dresden.de/ddimgdb
 
 Lets take a look at the original image, lossless compressed:
 ![Fine branches](https://github.com/plroit/Skyreach/blob/master/docs/Nikon_cropped.png)
-Did you notice the fine tips of the tree branches?
+
+Did you spot the fine tips of the tree branches?
 
 Sophisticated image viewing applications today provide efficient and scalable
 methods to view images. These applications try to minimize the time and resources
@@ -124,6 +125,7 @@ will try to use the available data to make a partial reconstruction of the image
 and display that to the user. 
 
 ![Up-sampled](https://github.com/plroit/Skyreach/blob/master/docs/upsampled_image_from_R3.png)
+
 Can you notice the branches now? 
 
 For low bandwidth clients, a partial reconstruction enhances user experience,
