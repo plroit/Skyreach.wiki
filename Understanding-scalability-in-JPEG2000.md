@@ -194,11 +194,11 @@ hunch.
 
 ![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R4_vs_L1.png)
 
-![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R4_vs_L1.png)
+![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R3_vs_L2.png)
 
-![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R4_vs_L1.png)
+![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R2_vs_L3.png)
 
-![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R4_vs_L1.png)
+![R4 vs L1](https://github.com/plroit/Skyreach/blob/master/docs/upsampling_vs_quality_R1_vs_L4.png)
 
 Lets compare the byte sizes of the images according to their reduction factor.
 The size of the resolution level in JPEG2000 is obtained by using a transcoding 
